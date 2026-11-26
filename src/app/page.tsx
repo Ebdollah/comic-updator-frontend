@@ -23,6 +23,7 @@ import {
   Sparkles,
   Zap,
   Flame,
+  BookOpen,
   ArrowUpDown,
   Calendar,
   Bookmark,
@@ -302,7 +303,7 @@ export default function Dashboard() {
       </header>
 
       {/* -------------------------------------------------------------
-          SOURCE TABS (VORTEX SCANS vs THUNDER SCANS)
+          SOURCE TABS (VORTEX SCANS, THUNDER SCANS, MANHUA)
       ------------------------------------------------------------- */}
       {sources.length > 1 && (
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
@@ -314,6 +315,7 @@ export default function Dashboard() {
             {sources.map((s) => {
               const isActive = s.id === source;
               const isThunder = s.id.includes("thunder");
+              const isManhua = s.id === "kuaikan";
               return (
                 <button
                   key={s.id}
@@ -330,7 +332,9 @@ export default function Dashboard() {
                       : "text-muted hover:text-foreground hover:bg-white/[0.04]"
                   }`}
                 >
-                  {isThunder ? (
+                  {isManhua ? (
+                    <BookOpen className="h-3.5 w-3.5" />
+                  ) : isThunder ? (
                     <Zap className="h-3.5 w-3.5" />
                   ) : (
                     <Flame className="h-3.5 w-3.5" />
