@@ -22,6 +22,10 @@ export interface SeriesSummary {
   url: string;
   cover_url: string | null;
   original_cover_url?: string | null;
+  /** Title as the source prints it, set when `name` is a translation (Kuaikan). */
+  name_original?: string | null;
+  /** Tags as the source prints them, set when `genres` are translated. */
+  genres_original?: string[];
   rating: number | null;
   type: string | null;
   status: string | null;

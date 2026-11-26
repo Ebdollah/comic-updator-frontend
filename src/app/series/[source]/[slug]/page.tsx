@@ -238,6 +238,11 @@ export default function SeriesDetail() {
               <h1 className="mt-3 text-2xl font-black tracking-tight text-foreground sm:text-3xl lg:text-4xl">
                 {series.name}
               </h1>
+              {series.name_original && series.name_original !== series.name && (
+                <p lang="zh" className="mt-1 text-sm text-muted">
+                  {series.name_original}
+                </p>
+              )}
 
               {/* Genres */}
               {series.genres.length > 0 && (
