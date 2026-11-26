@@ -185,6 +185,8 @@ export default function SeriesDetail() {
           className="inline-flex items-center gap-2 rounded-xl border border-white/[0.08] bg-surface/80 px-3.5 py-1.5 text-xs font-semibold text-muted backdrop-blur-md transition-all hover:border-accent hover:text-foreground"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.svg" alt="" width={16} height={16} className="h-4 w-4 rounded" />
           <span>Back to Library</span>
         </Link>
 

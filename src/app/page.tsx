@@ -28,7 +28,6 @@ import {
   Calendar,
   Bookmark,
   ChevronUp,
-  Layers,
   SlidersHorizontal,
 } from "lucide-react";
 
@@ -279,9 +278,15 @@ export default function Dashboard() {
       ------------------------------------------------------------- */}
       <header className="relative z-20 mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.06] pb-6">
         <div className="flex items-center gap-3.5">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-tr from-rose-500 to-pink-600 shadow-lg shadow-rose-500/30">
-            <Layers className="h-6 w-6 text-white" />
-          </div>
+          {/* Same artwork as the app icons; regenerate with scripts/generate-icons.mjs. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo.svg"
+            alt=""
+            width={44}
+            height={44}
+            className="h-11 w-11 shrink-0 rounded-2xl shadow-lg shadow-rose-500/25"
+          />
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-2xl font-black tracking-tight text-foreground sm:text-3xl">
